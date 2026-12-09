@@ -1,4 +1,4 @@
 [submodule "zlib"]
 	path = zlib
-	url = ../zlib
+	url = git@github.com:cpp-port/zlib
 	branch = main
