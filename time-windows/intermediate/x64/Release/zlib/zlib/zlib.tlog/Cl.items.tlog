@@ -1,0 +1,15 @@
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\adler32.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\adler32.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\compress.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\compress.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\crc32.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\crc32.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\deflate.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\deflate.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\gzclose.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\gzclose.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\gzlib.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\gzlib.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\gzread.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\gzread.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\gzwrite.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\gzwrite.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\infback.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\infback.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\inffast.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\inffast.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\inflate.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\inflate.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\inftrees.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\inftrees.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\trees.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\trees.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\uncompr.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\uncompr.obj
+c:\Users\camilo\code\integration\console_build_tools\port\base\zlib\zutil.c;c:\Users\camilo\code\integration\console_build_tools\port\base\time-windows\intermediate\x64\Release\zlib\zlib\zutil.obj
